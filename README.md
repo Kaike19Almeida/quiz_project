@@ -2,7 +2,7 @@
 
 Quiz de música interativo desenvolvido com React e Next.js. Responda às perguntas, acumule pontos e descubra seu resultado ao final.
 
-🔗 **Demo:** https://quiz-project-sable-gamma.vercel.app
+🔗 **Demo:** https://quiz-project-kaike19almeidas-projects.vercel.app
 
 ## Tecnologias
 
